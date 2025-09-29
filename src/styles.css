@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(227, 243, 238);
+    text-align: center;
+}
+.hidden{
+    display: none;
+}
+select{
+    width: 200px;
+    height: 30px;
+    margin-top: 50px;
+}
+
+p{ 
+    font-size: 30px;
+    color: rgb(76, 98, 98);
+}
+.cat-info{
+    width: 1200px;
+    height: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+}
+h2{
+    font-size: 35px;
+}
